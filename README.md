@@ -105,8 +105,6 @@ Everything profiled for JPMorgan Chase is published on APIs.io rather than in th
 - [JPMorgan Chase Disputes Data Retrieval API](https://apis.io/apis/jp-morgan-chase/jp-morgan-chase-disputes-data-retrieval-api/) — Operations for fetching dispute-related data, such as list of disputes, details, status, and issuer documents
 - [JPMorgan Chase Document requests API](https://apis.io/apis/jp-morgan-chase/jp-morgan-chase-document-requests-api/) — View details of requests for documents.
 - [JPMorgan Chase Entity Validation API](https://apis.io/apis/jp-morgan-chase/jp-morgan-chase-entity-validation-api/) — API to validate entities
-- [JPMorgan Chase Health API](https://apis.io/apis/jp-morgan-chase/jp-morgan-chase-health-api/) — Service Health Checks
-- [JPMorgan Chase Health Check API](https://apis.io/apis/jp-morgan-chase/jp-morgan-chase-health-check-api/) — Validate the health of the service.
 - [JPMorgan Chase Merchant API](https://apis.io/apis/jp-morgan-chase/jp-morgan-chase-merchant-api/) — Merchant entity information
 - [JPMorgan Chase Merchant Catalog API](https://apis.io/apis/jp-morgan-chase/jp-morgan-chase-merchant-catalog-api/) — Operations related to generating and managing payment links
 - [JPMorgan Chase Merchant Notification API](https://apis.io/apis/jp-morgan-chase/jp-morgan-chase-merchant-notification-api/) — Operations related to merchant notifications.
@@ -122,7 +120,6 @@ Everything profiled for JPMorgan Chase is published on APIs.io rather than in th
 - [JPMorgan Chase Payment Request API](https://apis.io/apis/jp-morgan-chase/jp-morgan-chase-payment-request-api/) — Manage Payment Requests
 - [JPMorgan Chase Payment Request - Bulk API](https://apis.io/apis/jp-morgan-chase/jp-morgan-chase-payment-request-bulk-api/) — Manage Payment Requests in Bulk
 - [JPMorgan Chase Payment Returns API](https://apis.io/apis/jp-morgan-chase/jp-morgan-chase-payment-returns-api/) — API to initiate payment returns
-- [JPMorgan Chase Payments API](https://apis.io/apis/jp-morgan-chase/jp-morgan-chase-payments-api/) — API to initiate payments
 - [JPMorgan Chase Payouts API](https://apis.io/apis/jp-morgan-chase/jp-morgan-chase-payouts-api/) — Pay By Bank - PayoutsPayments
 - [JPMorgan Chase Personal Information API](https://apis.io/apis/jp-morgan-chase/jp-morgan-chase-personal-information-api/) — The Personal Information API from JPMorgan Chase — 1 operation(s) for personal information.
 - [JPMorgan Chase PIS API](https://apis.io/apis/jp-morgan-chase/jp-morgan-chase-pis-api/) — Payment Initiation Services
@@ -139,6 +136,9 @@ Everything profiled for JPMorgan Chase is published on APIs.io rather than in th
 - [JPMorgan Chase Token Lifecycle Management API](https://apis.io/apis/jp-morgan-chase/jp-morgan-chase-token-lifecycle-management-api/) — Manage or request token state information.
 - [JPMorgan Chase Token Processing API](https://apis.io/apis/jp-morgan-chase/jp-morgan-chase-token-processing-api/) — Manage or request tokens and cryptograms.
 - [JPMorgan Chase Banking API](https://apis.io/apis/jp-morgan-chase/jp-morgan-chase-banking-api/) — Banking operations
+- [JPMorgan Chase Health API](https://apis.io/apis/jp-morgan-chase/jp-morgan-chase-health-api/) — Service Health Checks
+- [JPMorgan Chase Health Check API](https://apis.io/apis/jp-morgan-chase/jp-morgan-chase-health-check-api/) — Validate the health of the service.
+- [JPMorgan Chase Payments API](https://apis.io/apis/jp-morgan-chase/jp-morgan-chase-payments-api/) — API to initiate payments
 
 ### Published properties
 
@@ -155,6 +155,49 @@ Event-driven and webhook contracts.
 GraphQL schemas.
 
 - [JPMorgan Chase GraphQL Schema](https://apis.io/graphqls/jp-morgan-chase/jpmorgan-chase-graphql/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [JPMorgan Chase Agentic Access](https://apis.io/agentic-access/jp-morgan-chase/jp-morgan-chase-agentic-access/)
+
+#### JSON Schema (164)
+
+The data models the API reads and writes.
+
+- [acceptDisputeResponse](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-accept-dispute-response/)
+- [acceptRequest](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-accept-request/)
+- [AccountBalanceResponseV2](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-account-balance-response-v2/)
+- [AccountBalances](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-account-balances/)
+- [Account Contact entity](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-account-contact/)
+- [AccountDetails](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-account-details/)
+- [accountGetUpdateResponse](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-account-get-update-response/)
+- [Account Payment Networks](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-account-payment-networks/)
+- [accountUpdateRequest](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-account-update-request/)
+- [accountUpdateResponse](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-account-update-response/)
+- [Account With Details entity](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-account-with-details/)
+- [Accounts entity](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-accounts/)
+- [ackMessagesRequest](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-ack-messages-request/)
+- [ackMessagesResponse](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-ack-messages-response/)
+- [acquirerTokenProvisionRequest](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-acquirer-token-provision-request/)
+- [acquirerTokenProvisionResponse](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-acquirer-token-provision-response/)
+- [AddAccountRestrictionRequestV2](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-add-account-restriction-request-v2/)
+- [AddAccountRestrictionResponseV2](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-add-account-restriction-response-v2/)
+- [authenticationByIdRequest](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-authentication-by-id-request/)
+- [authenticationByIdResponse](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-authentication-by-id-response/)
+- [authenticationRequest](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-authentication-request/)
+- [authenticationResponse](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-authentication-response/)
+- [AuthorizeRequest](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-authorize-request/)
+- [BalanceInquiry](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-balance-inquiry/)
+- [bulkImportFileStatusResponse](https://apis.io/schemas/jp-morgan-chase/jp-morgan-chase-bulk-import-file-status-response/)
+- …and 139 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Jp Morgan Chase Context](https://apis.io/jsonld/jp-morgan-chase/jp-morgan-chase-context/)
 
 #### Collections (26)
 
@@ -187,30 +230,67 @@ Postman and Open Collection request collections.
 - [Wallet Decryption API](https://apis.io/collections/jp-morgan-chase/open-jp-morgan-chase-wallet-decryption-api/)
 - …and 1 more published on APIs.io
 
+#### Overlays (73)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [JPMorgan Chase Account Information Api Certification Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-account-information-api-certification-overlay/)
+- [JPMorgan Chase Account Information Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-account-information-api-phrasing-overlay/)
+- [JPMorgan Chase Account Restrictions Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-account-restrictions-api-phrasing-overlay/)
+- [JPMorgan Chase Account Services Api Certification Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-account-services-api-certification-overlay/)
+- [JPMorgan Chase Account Services Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-account-services-api-phrasing-overlay/)
+- [JPMorgan Chase Account Statements Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-account-statements-api-phrasing-overlay/)
+- [JPMorgan Chase Account Transactions Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-account-transactions-api-phrasing-overlay/)
+- [JPMorgan Chase Account Updates Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-account-updates-api-phrasing-overlay/)
+- [JPMorgan Chase Account Validation Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-account-validation-api-phrasing-overlay/)
+- [JPMorgan Chase Accounts Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-accounts-api-phrasing-overlay/)
+- [JPMorgan Chase Addresses Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-addresses-api-phrasing-overlay/)
+- [JPMorgan Chase Ais Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-ais-api-phrasing-overlay/)
+- [JPMorgan Chase Authentication Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-authentication-api-phrasing-overlay/)
+- [JPMorgan Chase Balances Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-balances-api-phrasing-overlay/)
+- [JPMorgan Chase Banking Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-banking-api-phrasing-overlay/)
+- [JPMorgan Chase Bulk Import Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-bulk-import-api-phrasing-overlay/)
+- [JPMorgan Chase Bulk Key Management Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-bulk-key-management-api-phrasing-overlay/)
+- [JPMorgan Chase Bulk Operation Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-bulk-operation-api-phrasing-overlay/)
+- [JPMorgan Chase Checkout Intent Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-checkout-intent-api-phrasing-overlay/)
+- [JPMorgan Chase Clients Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-clients-api-phrasing-overlay/)
+- [JPMorgan Chase Communication Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-communication-api-phrasing-overlay/)
+- [JPMorgan Chase Connectivity Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-connectivity-api-phrasing-overlay/)
+- [JPMorgan Chase Consents Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-consents-api-phrasing-overlay/)
+- [JPMorgan Chase Consumer Profiles Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-consumer-profiles-api-phrasing-overlay/)
+- [JPMorgan Chase Cryptograms Request Api Phrasing Overlay](https://apis.io/overlays/jp-morgan-chase/jp-morgan-chase-cryptograms-request-api-phrasing-overlay/)
+- …and 48 more published on APIs.io
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [JPMorgan Chase API Rules](https://apis.io/rules/jp-morgan-chase/jp-morgan-chase-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Jp Morgan Chase Authentication](https://apis.io/security/jp-morgan-chase/jp-morgan-chase-authentication/)
-- [Jp Morgan Chase Domain Security](https://apis.io/security/jp-morgan-chase/jp-morgan-chase-domain-security/)
+- [JPMorgan Chase Authentication](https://apis.io/security/jp-morgan-chase/jp-morgan-chase-authentication/)
+- [JPMorgan Chase Domain Security](https://apis.io/security/jp-morgan-chase/jp-morgan-chase-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Jp Morgan Chase Plans Pricing](https://apis.io/plans/jp-morgan-chase/jp-morgan-chase-plans-pricing/)
+- [JPMorgan Chase Plans Pricing](https://apis.io/plans/jp-morgan-chase/jp-morgan-chase-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Jp Morgan Chase Rate Limits](https://apis.io/rate-limits/jp-morgan-chase/jp-morgan-chase-rate-limits/)
+- [JPMorgan Chase Rate Limits](https://apis.io/rate-limits/jp-morgan-chase/jp-morgan-chase-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Jp Morgan Chase Finops](https://apis.io/finops/jp-morgan-chase/jp-morgan-chase-finops/)
+- [JPMorgan Chase Finops](https://apis.io/finops/jp-morgan-chase/jp-morgan-chase-finops/)
 
 ## Where to find this API
 
@@ -223,23 +303,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Sign up](https://developer.payments.jpmorgan.com/docs/become-a-client)
 - [Blog](https://developer.payments.jpmorgan.com/blog)
 - [Terms of service](https://www.jpmorgan.com/terms)
-- [Privacy policy](https://www.jpmorganchase.com/privacy)
+- [Privacy policy](https://www.jpmorganchase.com/legal/privacy)
 - [GitHub](https://github.com/jpmorganchase)
 
 ## API Evangelist rating
 
-**Kin Score 50.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 53.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 79.5 |
-| Contract quality | 68.5 |
-| Contract governance | 0.0 |
-| Operational transparency | 42.1 |
+| Discoverability | 80.4 |
+| Contract quality | 68.8 |
+| Contract governance | 13.6 |
+| Operational transparency | 40.5 |
 | Developer ergonomics | 59.5 |
-| Access clarity | 28.9 |
+| Access clarity | 34.0 |
 
-**Agent readiness 42.4** — agent-native
+**Agent readiness 41.6** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -252,7 +332,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -264,6 +344,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 15.7** — Banking & Open Finance
 
